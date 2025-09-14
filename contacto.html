@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contacto</title>
+  <link rel="stylesheet" href="../Proyecto 1/CSS/estilo.css">
+</head>
+
+<body>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="acerca.html">Acerca de</a>
+    <a href="contacto.html">Contacto</a>
+
+  </nav>
+
+  <h1>Formulario de Contacto</h1>
+  <p>Completa los siguientes campos para ponerte en contacto:</p>
+
+  <form>
+    <label for="nombre">Nombre:</label><br>
+    <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required><br><br>
+
+    <label for="correo">Correo:</label><br>
+    <input type="email" id="correo" name="correo" placeholder="ejemplo@email.com" required><br><br>
+
+    <label for="mensaje">Mensaje:</label><br>
+    <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje aquí..." required></textarea><br><br>
+
+    <label for="genero">Género:</label><br>
+    <select id="genero" name="genero" required>
+      <option value="">Seleccione...</option>
+      <option value="masculino">Masculino</option>
+      <option value="femenino">Femenino</option>
+      <option value="otro">Otro</option>
+    </select>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+</body>
+<footer>
+    <p>&copy; 2025 Mi Pagina web sobre Maze Runner</p>
+    <p>Desarrollado por Jaiver Jaramillo</p>
+    <p>Cualquier aporte enviar unos pesos a Nequi</p>
+  </footer>
+</html>
